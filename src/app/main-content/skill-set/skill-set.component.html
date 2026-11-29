@@ -23,6 +23,35 @@
             }
         </div>
 
+        <div class="capability-matrix stagger-2" appScrollReveal>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Domain</th>
+                        <th>Stack &amp; Standards</th>
+                        <th>Production Proof</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Frontend &amp; Reactivity</td>
+                        <td>Angular 19+, Standalone, Signals, TypeScript</td>
+                        <td>Truckmanagement Dashboard</td>
+                    </tr>
+                    <tr>
+                        <td>Quality &amp; Testing</td>
+                        <td>TDD (Jasmine/Karma), Clean Code (&lt;= 14 lines)</td>
+                        <td>Portfolio2 &amp; Fleet App</td>
+                    </tr>
+                    <tr>
+                        <td>Backend &amp; Security</td>
+                        <td>Supabase (PostgreSQL, RLS), CSP, HSTS, DMARC</td>
+                        <td>Fleet Dashboard &amp; Portfolio (A+)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
         <div class="peel-wrapper">
             <div class="sticker-container" (click)="toggleCover()">
 
@@ -40,7 +69,10 @@
 
                 <div class="sticker-cover" [class.peeled]="!isCoverVisible()">
                     <p class="peel-label" [innerHTML]="'skills.peelAni' | translate"></p>
-                    <span class="finger-emoji">👉</span>
+                    <svg class="peel-arrow-icon" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M5 12h14M13 5l7 7-7 7" />
+                    </svg>
                 </div>
 
             </div>

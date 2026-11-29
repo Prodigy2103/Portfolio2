@@ -10,18 +10,10 @@
     overflow: hidden;
 
     .bg-glow-orb {
-        position: absolute;
-        border-radius: 50%;
-        filter: blur(6rem);
-        pointer-events: none;
-        opacity: 0.16;
-        z-index: 0;
-        @include all.size($w: 26rem, $h: 26rem);
-        background: radial-gradient(circle, #8b5cf6 0%, rgba(139, 92, 246, 0) 70%);
-        @include all.absolute($top: 8%, $left: -6%);
+        display: none;
     }
 
-    h1 {
+    .section-headline {
         font-size: clamp(2.2rem, 8dvw, 4rem);
         margin-bottom: 3.5rem;
         text-align: center;
@@ -47,17 +39,15 @@
         .info-card {
             width: 100%;
             @include all.fl($gap: 1rem, $alit: center);
-            @include all.marpad($pad: 1.2rem 1.5rem);
-            background: var(--bg-card);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            @include all.marpad($pad: 1rem 1.5rem);
+            background: var(--bg-surface);
             border-radius: 1rem;
             border: 1px solid var(--border-subtle);
-            border-left: 0.35rem solid #8b5cf6;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            border-left: 3px solid var(--accent-primary);
+            box-shadow: var(--shadow-sm);
             opacity: 0;
-            transform: translateX(-30px);
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: translateX(-24px);
+            transition: transform var(--transition-fast), opacity var(--transition-fast), border-color var(--transition-fast);
 
             &.show {
                 opacity: 1;
@@ -65,16 +55,14 @@
             }
 
             &:hover {
-                transform: translateY(-3px) translateX(6px);
+                transform: translateY(-2px);
                 background: var(--bg-card-hover);
-                border-color: rgba(139, 92, 246, 0.5);
-                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 18px rgba(139, 92, 246, 0.25);
+                border-color: var(--border-medium);
             }
 
             svg {
-                color: #c084fc;
+                color: var(--accent-primary);
                 flex-shrink: 0;
-                filter: drop-shadow(0 0 6px rgba(192, 132, 252, 0.4));
             }
 
             span {
@@ -99,10 +87,10 @@
 
         .subtitle {
             font-family: var(--font-display);
-            color: #d8b4fe;
+            color: var(--accent-hover);
             text-transform: uppercase;
-            letter-spacing: 0.15em;
-            margin-bottom: 0.7rem;
+            letter-spacing: 0.12em;
+            margin-bottom: 0.5rem;
             font-size: 0.9rem;
             font-weight: 600;
         }
@@ -110,13 +98,13 @@
         .title {
             font-size: clamp(1.8rem, 5dvw, 2.5rem);
             font-weight: 800;
-            margin-bottom: 15px;
+            margin-bottom: 1rem;
             color: var(--text-primary);
         }
 
         .divider {
-            @include all.size($w: 5rem, $h: 0.25rem);
-            background: linear-gradient(90deg, #8b5cf6 0%, #06b6d4 100%);
+            @include all.size($w: 4rem, $h: 3px);
+            background: var(--accent-primary);
             margin-bottom: 2rem;
             border-radius: 9999px;
         }

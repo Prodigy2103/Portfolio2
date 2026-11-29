@@ -1,6 +1,6 @@
 <section id="about" class="about-section">
 	<div class="bg-glow-orb" aria-hidden="true"></div>
-	<h1 appScrollReveal>{{ 'about.headline' | translate }}</h1>
+	<h2 class="section-headline" appScrollReveal>{{ 'about.headline' | translate }}</h2>
 	<div class="container">
 		
 		<div class="cards-side" appScrollReveal>
@@ -17,7 +17,7 @@
 
 		<div class="text-side stagger-1" appScrollReveal [class.show]="isVisible()">
 			<p class="subtitle">{{ 'about.privacyline' | translate }}</p>
-			<h2 class="title">{{ 'about.title' | translate }}</h2>
+			<h3 class="title">{{ 'about.title' | translate }}</h3>
 			<div class="divider"></div>
 			<p class="description" [innerHTML]="'about.description' | translate"></p>
 

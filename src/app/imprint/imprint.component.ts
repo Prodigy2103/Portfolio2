@@ -1,8 +1,8 @@
-import { Component, OnInit, Inject, OnDestroy } from '@angular/core';
-import { CommonModule, DOCUMENT } from '@angular/common';
+import { Component, OnInit, OnDestroy, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { TranslateModule } from '@ngx-translate/core';
-import { Title } from '@angular/platform-browser';
 import { RouterModule } from '@angular/router';
+import { SeoMetadataService } from '../shared/service/seo-metadata.service';
 
 @Component({
   selector: 'app-imprint',
@@ -12,37 +12,21 @@ import { RouterModule } from '@angular/router';
   styleUrl: './imprint.component.scss'
 })
 export class ImprintComponent implements OnInit, OnDestroy {
-  private readonly canonicalUrl = 'https://marcus-guehne.com/imprint';
-
-  constructor(
-    private titleService: Title,
-    @Inject(DOCUMENT) private doc: Document
-  ) {
-    this.titleService.setTitle("Impressum | Marcus Gühne");
-  }
+  private readonly seoMetadata = inject(SeoMetadataService);
 
   ngOnInit(): void {
-    this.setCanonicalURL(this.canonicalUrl);
+    this.seoMetadata.updateRouteMetadata(
+      'Impressum | Marcus Gühne',
+      'Impressum und rechtliche Angaben von Marcus Gühne, Frontend Developer in Oschatz.',
+      'https://marcus-guehne.com/imprint',
+    );
   }
 
   ngOnDestroy(): void {
-    this.removeCanonicalURL();
-  }
-
-  private setCanonicalURL(url: string): void {
-    let link: HTMLLinkElement | null = this.doc.querySelector('link[rel="canonical"]');
-    if (!link) {
-      link = this.doc.createElement('link');
-      link.setAttribute('rel', 'canonical');
-      this.doc.head.appendChild(link);
-    }
-    link.setAttribute('href', url);
-  }
-
-  private removeCanonicalURL(): void {
-    const link = this.doc.querySelector('link[rel="canonical"]');
-    if (link) {
-      this.doc.head.removeChild(link);
-    }
+    this.seoMetadata.updateRouteMetadata(
+      'Marcus Gühne | Frontend Developer & Web Design Oschatz',
+      'Professionelle Frontend-Entwicklung & Webdesign von Marcus Gühne. Experte für Angular, TypeScript & moderne Web-Apps.',
+      'https://marcus-guehne.com/',
+    );
   }
 }

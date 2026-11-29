@@ -31,7 +31,7 @@
 		"privacyline": "Lokal vernetzt – Digital ganz vorn",
 		"title": "Ihr Business verdient eine Website, die arbeitet – nicht nur existiert.",
 		"headlineHighlight": "Hol dir Web-Tech von morgen.",
-		"description": "Hi, ich bin <strong>Marcus Gühne</strong>. Ich baue keine Standard-Seiten – ich entwickle digitale Erlebnisse. Als Frontend Developer nutze ich <strong>Angular</strong>, um Webanwendungen zu kreieren, die flüssig laufen, top aussehen und deine Kunden begeistern.<br><br>Von Oschatz aus in die Cloud: Ich bringe dein Business online, egal ob du einen Traditionsbetrieb führst oder ein junges Start-up bist. Lass uns deine Vision ins Netz bringen – smart, schnell und ready for the future.",
+		"description": "<strong>Marcus Gühne</strong> ist ein Frontend-Entwickler aus Oschatz (Sachsen) mit Spezialisierung auf <strong>Angular 19+</strong>, <strong>TypeScript</strong>, reaktives State-Management mit <strong>Signals</strong> und <strong>Test-Driven Development (TDD)</strong>.<br><br>Meine Web-Applikationen verbinden skalierbare PostgreSQL-/Supabase-Backends mit deterministischen Clean-Code-Architekturen, WCAG-2.2-Barrierefreiheit und gehärteter Web-Security (CSP, HSTS, DMARC) – für Unternehmen und Start-ups im Full-Remote-Setup.",
 		"location": "Base: Oschatz, Sachsen",
 		"relocation": "Status: Ready für neue Projekte",
 		"remote": "Setup: Full Remote"

@@ -9,24 +9,7 @@
     background: #0b0f17;
 
     .ambient-glow {
-        position: absolute;
-        border-radius: 50%;
-        filter: blur(6rem);
-        pointer-events: none;
-        opacity: 0.22;
-        z-index: 0;
-
-        &.orb-left {
-            @include all.size($w: 32rem, $h: 32rem);
-            background: radial-gradient(circle, #8b5cf6 0%, rgba(139, 92, 246, 0) 70%);
-            @include all.absolute($top: 5%, $left: -5%);
-        }
-
-        &.orb-right {
-            @include all.size($w: 35rem, $h: 35rem);
-            background: radial-gradient(circle, #06b6d4 0%, #3b82f6 40%, rgba(59, 130, 246, 0) 70%);
-            @include all.absolute($top: 20%, $right: -8%);
-        }
+        display: none;
     }
 
     .main-content-wrapper {
@@ -170,25 +153,24 @@
     }
 
     .btn-primary-gradient {
-        background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);
+        background: var(--accent-primary);
         color: #ffffff;
-        box-shadow: 0 0 20px -3px rgba(139, 92, 246, 0.5);
+        box-shadow: var(--shadow-sm);
 
         &:hover {
+            background: var(--accent-hover);
             transform: translateY(-2px);
-            box-shadow: 0 0 28px -1px rgba(139, 92, 246, 0.7);
         }
     }
 
     .btn-secondary-glass {
-        background: rgba(255, 255, 255, 0.04);
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        backdrop-filter: blur(12px);
-        color: #f1f5f9;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
 
         &:hover {
-            background: rgba(255, 255, 255, 0.1);
-            border-color: rgba(255, 255, 255, 0.4);
+            background: var(--bg-card-hover);
+            border-color: var(--border-medium);
             transform: translateY(-2px);
         }
     }
@@ -201,24 +183,23 @@
             @include all.size($w: 2.75rem, $h: 2.75rem);
             @include all.fl($jc: center, $alit: center);
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            transition: all 0.25s ease;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
 
             img {
                 filter: brightness(0) invert(0.85);
-                transition: transform 0.25s ease, filter 0.25s ease;
+                transition: transform var(--transition-fast), filter var(--transition-fast);
             }
 
             &:hover {
-                background: rgba(139, 92, 246, 0.25);
-                border-color: #8b5cf6;
-                transform: translateY(-3px);
-                box-shadow: 0 0 14px rgba(139, 92, 246, 0.4);
+                background: var(--accent-soft);
+                border-color: var(--accent-primary);
+                transform: translateY(-2px);
 
                 img {
                     filter: brightness(0) invert(1);
-                    transform: scale(1.1);
+                    transform: scale(1.08);
                 }
             }
         }

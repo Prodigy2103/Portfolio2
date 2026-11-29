@@ -55,8 +55,8 @@
     }
 
     .accent-line {
-        @include all.size($w: 5rem, $h: 0.25rem);
-        background: linear-gradient(90deg, #8b5cf6 0%, #06b6d4 100%);
+        @include all.size($w: 4rem, $h: 3px);
+        background: var(--accent-primary);
         border-radius: 9999px;
         margin: 0.5rem auto 0;
     }
@@ -65,7 +65,7 @@
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 1.25rem;
+    gap: 1.5rem;
     margin-bottom: 3rem;
 
     @media (max-width: 1024px) {
@@ -78,21 +78,18 @@
 
     .skill-card {
         @include all.fl($alit: center, $jc: center, $gap: 1rem, $flexdir: column);
-        background: var(--bg-card);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
+        background: var(--bg-surface);
         border: 1px solid var(--border-subtle);
         border-radius: 1rem;
         padding: 1.5rem 1rem;
-        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: transform var(--transition-fast), border-color var(--transition-fast);
         cursor: pointer;
-        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+        box-shadow: var(--shadow-sm);
 
         &:hover {
             background: var(--bg-card-hover);
-            transform: translateY(-4px);
-            border-color: rgba(139, 92, 246, 0.5);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 16px rgba(139, 92, 246, 0.3);
+            transform: translateY(-2px);
+            border-color: var(--border-medium);
         }
 
         .icon-wrapper {
@@ -228,5 +225,42 @@
                 }
             }
         }
+    }
+}
+
+.capability-matrix {
+    margin-bottom: 3rem;
+    overflow-x: auto;
+    border: 1px solid var(--border-subtle);
+    border-radius: 1rem;
+    background: var(--bg-surface);
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+    }
+
+    th,
+    td {
+        padding: 1rem 1.5rem;
+        border-bottom: 1px solid var(--border-subtle);
+        font-size: 0.95rem;
+    }
+
+    th {
+        color: var(--text-muted);
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 0.08em;
+    }
+
+    td {
+        color: var(--text-primary);
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
     }
 }

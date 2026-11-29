@@ -32,7 +32,7 @@
 		"privacyline": "Locally connected – Digitally ahead",
 		"title": "Your business deserves a website that works – not just exists.",
 		"headlineHighlight": "Get the web-tech of tomorrow.",
-		"description": "Hi, I'm <strong>Marcus Gühne</strong>. I don't just build standard pages – I develop digital experiences. As a Frontend Developer, I use <strong>Angular</strong> to create web applications that run smoothly, look stunning, and keep your users engaged.<br><br>From Oschatz to the cloud: I'll bring your business online, whether you run a traditional company or a fresh start-up. Let's bring your vision to the web – smart, fast, and ready for the future.",
+		"description": "<strong>Marcus Gühne</strong> is a Frontend Developer based in Oschatz (Germany) specializing in <strong>Angular 19+</strong>, <strong>TypeScript</strong>, reactive state management with <strong>Signals</strong>, and <strong>Test-Driven Development (TDD)</strong>.<br><br>His web applications combine scalable PostgreSQL/Supabase backends with Clean Code architecture, WCAG 2.2 accessibility, and hardened web security (CSP, HSTS, DMARC) for remote teams and businesses.",
 		"location": "Base: Oschatz, Germany",
 		"relocation": "Status: Open for new projects",
 		"remote": "Setup: Full Remote"
