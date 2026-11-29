@@ -22,7 +22,8 @@ const learningJournalData = [
       'Security-Hardening (A+): public/.htaccess und Express-Middleware in src/server.ts gehärtet; inlineCritical deaktiviert, um script-src ohne unsafe-inline zu betreiben.',
       'Design & Anti-UI Slop: DESIGN.md als Single Source of Truth angelegt, --text-muted auf #8596ab (WCAG 2.2 AA > 5.4:1) angehoben, Emoji-Icon durch SVG ersetzt, Lila-Cyan-Gradients/Glows und 3-Karten-Reihen bereinigt.',
       'Google SEO: public/robots.txt korrekt benannt (inkl. AI-Crawler), Single-h1-Hierarchie mit .sr-only Hero-Text wiederhergestellt und SeoMetadataService (<= 14 Zeilen) für Imprint/Privacy/LanguageService eingeführt.',
-      'GEO / AI-Search: Direct-Answer-Texte in de.json/en.json, semantische Kompetenz-Matrix in skill-set und erweitertes JSON-LD (knowsAbout, FAQPage) ergänzt; Google Search Console & Bing Webmaster Tools (Live URL grün) aktualisiert.'
+      'GEO / AI-Search: Direct-Answer-Texte in de.json/en.json, semantische Kompetenz-Matrix in skill-set und erweitertes JSON-LD (knowsAbout, FAQPage) ergänzt; Google Search Console & Bing Webmaster Tools (Live URL grün) aktualisiert.',
+      'Monochrome Carbon Redesign (impeccable & frontend-design): Roo-Code-Handoff Paket 1 abgenommen und gesamtes Portfolio auf Carbon/Hairlines (#09090b / #111114 / #fafafa) ohne lila Glow-Orbs, ohne einseitige Balken und ohne PNG-Social-Icons (jetzt Inline-SVGs) umgestellt; View-My-Work-Kontrastbug behoben.'
     ]
   }
 ];

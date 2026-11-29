@@ -6,9 +6,8 @@
 }
 
 .card-body {
-	@include all.fl($flexdir: column);
+	@include all.fl($flexdir: column, $jc: space-between);
 	height: 100%;
-	min-height: 20rem;
 	background: transparent;
 	padding: 0;
 	color: var(--text-primary);
@@ -16,55 +15,53 @@
 }
 
 .quote {
-	color: #cbd5e1;
+	color: var(--text-primary);
 	line-height: 1.65;
 	font-weight: 400;
-	font-size: 1.05rem;
-	min-height: 10rem;
-	font-style: italic;
+	font-size: 1rem;
+	margin-bottom: 2rem;
+	font-style: normal;
 }
 
 .profile-footer {
 	width: 100%;
 	margin-top: auto;
-	padding-top: 1.25rem;
+	padding-top: 1rem;
 	border-top: 1px solid var(--border-subtle);
 	@include all.fl($jc: space-between, $alit: center);
 
 	h3 {
 		color: var(--text-primary);
 		font-weight: 700;
-		font-size: 1.1rem;
+		font-size: 1rem;
 		font-family: var(--font-display);
 		margin: 0;
 	}
 
 	.position {
 		color: var(--text-muted);
-		font-size: 0.9rem;
+		font-size: 0.875rem;
 		display: block;
 		margin-top: 0.2rem;
 	}
 }
 
 .linkedin-link {
-	font-size: 0.85rem;
-	padding: 0.4rem 0.85rem;
-	background: rgba(139, 92, 246, 0.12);
-	border: 1px solid rgba(139, 92, 246, 0.35);
-	color: #d8b4fe;
-	border-radius: 9999px;
-	transition: all 0.25s ease;
-
-	img {
-		width: 1rem;
-		height: 1rem;
-		filter: brightness(0) invert(1);
-	}
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--text-secondary);
+	text-decoration: none;
+	transition: color var(--transition-fast);
 
 	&:hover {
-		background: rgba(139, 92, 246, 0.25);
-		border-color: rgba(139, 92, 246, 0.6);
-		box-shadow: 0 0 12px rgba(139, 92, 246, 0.3);
+		color: var(--text-primary);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--accent-primary);
+		outline-offset: 2px;
 	}
 }

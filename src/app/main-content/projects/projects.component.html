@@ -4,7 +4,6 @@
     <div class="max-container">
 
         <div class="header-card" appScrollReveal>
-            <p class="overline">MY CRAFT</p>
             <h2 class="main-heading">PROJECTS</h2>
             <p class="description">
                 {{ 'projects.info.description' | translate }}
@@ -13,8 +12,12 @@
 
         <div class="slider-wrapper">
 
-            <button class="nav-arrow prev" (click)="scrollSlider('left')" title="Vorherige Projekte">
-                &#10094;
+            <button type="button" class="nav-arrow prev" (click)="scrollSlider('left')"
+                aria-label="Vorherige Projekte anzeigen" title="Vorherige Projekte">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 18l-6-6 6-6"></path>
+                </svg>
             </button>
 
             <div class="projects-slider" #projectSlider>
@@ -51,8 +54,12 @@
                 }
 
             </div>
-            <button class="nav-arrow next" (click)="scrollSlider('right')" title="Nächste Projekte">
-                &#10095;
+            <button type="button" class="nav-arrow next" (click)="scrollSlider('right')"
+                aria-label="Nächste Projekte anzeigen" title="Nächste Projekte">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 18l6-6-6-6"></path>
+                </svg>
             </button>
 
         </div>

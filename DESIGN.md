@@ -1,34 +1,32 @@
 # Portfolio2 Design System (`DESIGN.md`)
 
-Single Source of Truth für Farben, Typografie, Spacing und Motion nach WCAG 2.2 AA und Vercel Design Standards.
+**Direction:** Monochrome Carbon & Hairlines (`#09090b` / `#111114` / `#fafafa`).  
+No violet/cyan AI gradients, no decorative glow orbs, no one-sided colored bars on rounded cards.
 
-## 1. Farb- & Kontrast-Tokens (`src/styles.scss`)
+## 1. Color & Contrast Tokens (`src/styles.scss`)
 
-| Token | Wert | Zweck | WCAG 2.2 AA Kontrast |
+| Token | Value | Role | WCAG 2.2 AA Contrast |
 | :--- | :--- | :--- | :--- |
-| `--bg-primary` | `#0b0f17` | Root-Hintergrund | Basis |
-| `--bg-surface` | `#0f172a` | Karten- und Panel-Oberflächen | Basis |
-| `--bg-card` | `rgba(15, 23, 42, 0.82)` | Subtile Oberflächen-Tiefe | Basis |
-| `--bg-card-hover` | `rgba(30, 41, 59, 0.9)` | Hover-Oberfläche | Basis |
-| `--text-primary` | `#f8fafc` | Primärer Fließtext & Headings | ~18.6:1 auf `#0b0f17` |
-| `--text-secondary` | `#94a3b8` | Sekundärer Fließtext | ~7.6:1 auf `#0b0f17` |
-| `--text-muted` | `#8596ab` | Overlines, Labels, Meta-Text | ~5.8:1 auf `#0b0f17` / ~5.4:1 auf `#0f172a` |
-| `--accent-primary` | `#8b5cf6` | Primärer Akzent (Border, aktive States) | Dekorativ / Focus |
-| `--accent-hover` | `#a855f7` | Hover-Akzent | Dekorativ |
-| `--border-subtle` | `rgba(255, 255, 255, 0.08)` | Gestochen scharfe `1px`-Kanten | — |
-| `--border-medium` | `rgba(139, 92, 246, 0.4)` | Aktive/Hover-Kanten | — |
+| `--bg-primary` | `#09090b` | Root canvas (Carbon) | Base |
+| `--bg-surface` | `#111114` | Elevated sections / panels | Base |
+| `--bg-card` | `#141417` | Sharp container surface | Base |
+| `--bg-card-hover` | `#1c1c21` | Hover surface | Base |
+| `--text-primary` | `#fafafa` | Primary copy & headings | ~19.5:1 on `#09090b` |
+| `--text-secondary` | `#a1a1aa` | Secondary body copy | ~7.4:1 on `#09090b` |
+| `--text-muted` | `#8b8b96` | Labels, metadata, captions | ~5.6:1 on `#09090b` |
+| `--text-inverse` | `#09090b` | Text on `#fafafa` primary buttons | ~19.5:1 |
+| `--accent-primary` | `#fafafa` | Primary CTA & active focus ring | ~19.5:1 |
+| `--accent-hover` | `#e4e4e7` | Hover state for primary CTA | ~15.8:1 |
+| `--border-subtle` | `rgba(255, 255, 255, 0.09)` | Crisp `1px` hairlines | — |
+| `--border-medium` | `rgba(255, 255, 255, 0.24)` | Active / hover hairlines | — |
 
-## 2. Typografie (Maximal 2 Familien)
+## 2. Typography & Scale
 
-* `--font-display`: `"BriGro", system-ui, sans-serif` (Headings mit `letter-spacing: -0.02em`)
-* `--font-body`: `"BriGro", system-ui, sans-serif` (Body mit `line-height: 1.6`)
+* `--font-display` & `--font-body`: `"BriGro", system-ui, sans-serif` (max 2 families).
+* Headings: `letter-spacing: -0.02em;`, balanced measure.
+* Body: `line-height: 1.65;`, max measure `65ch–75ch`.
 
-## 3. Spacing (8pt-Skala)
+## 3. Motion & Browser Surfaces
 
-Ausschließlich Vielfache von `8px` (`0.5rem`, `1rem`, `1.5rem`, `2rem`, `3rem`, `4rem`) für Padding, Margin und Grid-Gaps.
-
-## 4. Motion & Micro-Interactions
-
-* Nur GPU-Eigenschaften animieren: `transform`, `opacity` (plus dezentes `border-color` / `background-color`).
-* Dauer: `150ms–250ms` mit `cubic-bezier(0.4, 0, 0.2, 1)` (`--transition-fast`).
-* Keine großflächigen Neon-Glows oder `transition: all`.
+* GPU-only transitions (`transform`, `opacity`, `border-color`, `background-color`) at `200ms cubic-bezier(0.4, 0, 0.2, 1)`.
+* Selection themed: `#fafafa` background with `#09090b` ink.

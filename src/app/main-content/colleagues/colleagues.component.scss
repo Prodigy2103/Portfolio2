@@ -32,57 +32,48 @@
 }
 
 .section-header {
-    text-align: center;
-    margin-bottom: 3.5rem;
-
-    .overline {
-        color: var(--text-muted);
-        text-transform: uppercase;
-        font-family: var(--font-display);
-        letter-spacing: 0.15em;
-        font-weight: 600;
-        margin-bottom: 0.5rem;
-    }
+    text-align: left;
+    margin-bottom: 3rem;
 
     .main-heading {
-        font-size: clamp(2.2rem, 8dvw, 3.5rem);
+        font-size: clamp(2.2rem, 6dvw, 3.25rem);
         font-weight: 800;
         font-family: var(--font-display);
         color: var(--text-primary);
-    }
-
-    .accent-line {
-        @include all.size($w: 4rem, $h: 3px);
-        background: var(--accent-primary);
-        border-radius: 9999px;
-        margin: 0.5rem auto 0;
     }
 }
 
 .testimonials-grid {
     display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
 
     @media (min-width: 900px) {
-        grid-template-columns: 1.35fr 1fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
 .testimonial-card {
     position: relative;
     z-index: 1;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-left: 3px solid var(--accent-primary);
-    border-radius: 1rem;
-    padding: 1.5rem;
-    box-shadow: var(--shadow-sm);
-    transition: transform var(--transition-fast), border-color var(--transition-fast);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border-subtle);
+    border-radius: 0;
+    padding: 2rem 1.5rem;
+    transition: background-color var(--transition-fast);
+
+    @media (min-width: 900px) {
+        border-bottom: none;
+        border-right: 1px solid var(--border-subtle);
+
+        &:last-child {
+            border-right: none;
+        }
+    }
 
     &:hover {
-        transform: translateY(-2px);
-        background: var(--bg-card-hover);
-        border-color: var(--border-medium);
+        background: var(--bg-surface);
     }
 }

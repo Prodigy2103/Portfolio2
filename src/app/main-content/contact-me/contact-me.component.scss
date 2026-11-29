@@ -9,11 +9,7 @@
     padding: 6rem 1rem;
 
     .bg-decoration {
-        @include all.absolute($top: -10%, $right: -5%);
-        @include all.size($w: 35rem, $h: 35rem);
-        background: radial-gradient(circle, rgba(139, 92, 246, 0.22) 0%, rgba(6, 182, 212, 0.12) 40%, transparent 70%);
-        filter: blur(6rem);
-        z-index: 1;
+        display: none;
     }
 }
 
@@ -64,12 +60,9 @@
 }
 
 .glass-effect {
-    background: rgba(15, 23, 42, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-    border-radius: 1.5rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
     padding: 2.5rem;
     position: relative;
     overflow: hidden;
@@ -94,15 +87,14 @@
     input,
     textarea {
         width: 100%;
-        background: rgba(11, 15, 23, 0.7);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-bottom: 2px solid rgba(139, 92, 246, 0.4);
-        border-radius: 0.5rem;
+        background: var(--bg-primary);
+        border: 1px solid var(--border-subtle);
+        border-radius: 6px;
         padding: 0.8rem 1rem;
-        color: #f8fafc;
+        color: var(--text-primary);
         font-size: 1rem;
         font-family: var(--font-body);
-        transition: all 0.25s ease;
+        transition: border-color var(--transition-fast), background-color var(--transition-fast);
 
         &::placeholder {
             color: var(--text-muted);
@@ -111,9 +103,8 @@
 
         &:focus {
             outline: none;
-            border-color: #8b5cf6;
-            background: rgba(15, 23, 42, 0.95);
-            box-shadow: 0 0 16px -2px rgba(139, 92, 246, 0.45);
+            border-color: var(--accent-primary);
+            background: var(--bg-card);
         }
     }
 
